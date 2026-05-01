@@ -1,0 +1,13 @@
+-- Create schemas
+CREATE SCHEMA IF NOT EXISTS raw;
+CREATE SCHEMA IF NOT EXISTS processed;
+CREATE SCHEMA IF NOT EXISTS features;
+CREATE SCHEMA IF NOT EXISTS signals;
+CREATE SCHEMA IF NOT EXISTS feedback;
+
+-- Migration tracking
+CREATE TABLE IF NOT EXISTS raw.migrations (
+    id       SERIAL PRIMARY KEY,
+    name     TEXT UNIQUE NOT NULL,
+    applied_at TIMESTAMPTZ DEFAULT NOW()
+);

@@ -1,0 +1,52 @@
+# ── Data — never commit source data (Redfin ToS restricts redistribution) ──
+data/raw/
+data/processed/
+*.csv
+*.tsv
+*.tsv000
+*.parquet
+*.db
+*.sqlite
+
+# ── Environment — API keys and credentials ──
+.env
+*.env.local
+.env.*
+!.env.example
+
+# ── Claude Code project settings — contains local permission config ──
+.claude/
+
+# ── Python ──
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+dist/
+build/
+
+# ── Jupyter ──
+.ipynb_checkpoints/
+notebooks/*.csv
+notebooks/*.tsv
+
+# ── Node / Frontend ──
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# ── Models (optional — uncomment to exclude trained model artifacts) ──
+# models/*.pkl
+
+# ── Docker ──
+.docker/
+
+# ── OS ──
+.DS_Store
+Thumbs.db
+desktop.ini
